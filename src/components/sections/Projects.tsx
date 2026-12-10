@@ -45,11 +45,13 @@ function ProjectCard({
         
         {/* Carousel hamesha background layer (z-0) par rahega */}
         <div className="absolute inset-0 z-0">
-          <ImageCarousel 
-            images={project.image} 
-            alt={project.name} 
-            accentColorClass={a.text} 
-          />
+          {project.image.length > 0 ? (
+            <ImageCarousel images={project.image} alt={project.name} accentColorClass={a.text} />
+          ) : (
+            <div aria-hidden="true" className="flex h-full items-center justify-center bg-forest">
+              <span className="font-serif text-7xl text-paper/70">♜</span>
+            </div>
+          )}
         </div>
 
         {/* Gradient Overlay (z-10) taaki text smoothly visible ho */}
