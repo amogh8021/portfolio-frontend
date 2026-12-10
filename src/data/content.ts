@@ -148,6 +148,41 @@ export interface Project {
 
 
 export const projects: Project[] = [
+  {
+    slug: "pulse",
+    name: "Pulse",
+    tagline: "API monitoring and rate limiting",
+    category: "Full Stack",
+    duration: "2026",
+    image: [],
+    accent: "ink",
+    status: "shipped",
+    github: "https://github.com/amogh8021/Pulse--API-monitoring-and-rate-limiting",
+    metrics: [
+      { label: "Checks", value: "Scheduled" },
+      { label: "Rate limits", value: "HTTP 429" },
+    ],
+    problem:
+      "A failing endpoint can go unnoticed without a record of health checks, response times, and incident history.",
+    solution:
+      "Pulse runs scheduled and on-demand API checks and displays uptime, latency, and incident history in a React workspace.",
+    architecture:
+      "A Spring Boot API stores monitor schedules and execution history in PostgreSQL. Flyway manages schema changes, and Docker Compose runs the React frontend, API, and database.",
+    challenges:
+      "Preventing manual and scheduled checks from overlapping while keeping outbound requests limited to operator-approved destinations.",
+    lessons:
+      "Repeated failures and recoveries need explicit thresholds to avoid opening and closing incidents on every transient error.",
+    features: [
+      "Application-based monitor groups",
+      "Scheduled and on-demand GET checks",
+      "Configurable incident and recovery thresholds",
+      "Availability and latency analytics",
+      "In-app and optional email alerts",
+      "Fixed-window inbound rate limiting",
+    ],
+    techStack: ["Java 21", "Spring Boot", "React", "PostgreSQL", "Docker", "Flyway"],
+  },
+
 
   {
   slug: "bookstore",
@@ -172,8 +207,6 @@ export const projects: Project[] = [
   status: "shipped",
 
   github: "https://github.com/amogh8021/Bookstore",
-
-  live: "#",
 
   metrics: [
     {
@@ -266,9 +299,6 @@ export const projects: Project[] = [
 
   status: "in-progress",
 
-  github: "https://github.com/amogh8021",
-
-  live: "#",
 
   metrics: [
     {
@@ -337,85 +367,7 @@ export const projects: Project[] = [
 
 },
 
-  {
-    slug: "juttjao",
 
-    name: "JuttJao",
-
-    tagline: "Khelna Hai? JuttJao.",
-
-    category: "Full Stack",
-
-    duration: "Planning",
-
-    image: [
-      "/projects/bookstore.webp",
-      "/projects/bookstore-dashboard.webp",
-      "/projects/bookstore-cart.webp"
-    ],
-
-    accent: "forest",
-
-    status: "in-progress",
-
-    github: "https://github.com/amogh8021/Poshansetu",
-
-    live: "#",
-
-    metrics: [
-      {
-        label: "Stage",
-        value: "Planning",
-      },
-      {
-        label: "Focus",
-        value: "Community",
-      },
-      {
-        label: "Backend",
-        value: "Spring",
-      },
-      {
-        label: "Frontend",
-        value: "React",
-      },
-    ],
-
-    problem:
-      "Players often struggle to find teammates for casual sports. Existing solutions rely on WhatsApp groups and personal contacts, making last-minute coordination difficult.",
-
-    solution:
-      "A hyperlocal sports community platform where users can create matches, discover nearby games, join teams and build trusted player communities.",
-
-    architecture:
-      "Planned architecture consists of a Spring Boot REST backend, JWT authentication, MySQL database and React frontend following modular service-oriented design.",
-
-    techStack: [
-      "Spring Boot",
-      "Spring Security",
-      "JWT",
-      "React",
-      "MySQL",
-    ],
-
-    features: [
-      "Create Matches",
-      "Join Nearby Matches",
-      "Player Profiles",
-      "Sports Communities",
-      "Organizer Dashboard",
-      "Authentication",
-      "Future Reputation System",
-    ],
-
-    challenges:
-      "Understanding the real user problem before writing code. Product research is more important than jumping directly into development.",
-
-    lessons:
-      "Software engineering starts with understanding users, not writing code. Good planning saves months of unnecessary development.",
-  },
-
- 
 ];
 
 export type StrategicMove = {

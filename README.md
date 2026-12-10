@@ -57,7 +57,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/portfolio-frontend.git
+git clone https://github.com/amogh8021/portfolio-frontend.git
 cd portfolio-frontend
 ```
 
@@ -67,15 +67,9 @@ cd portfolio-frontend
 npm install
 ```
 
-### 3. Configure Environment Variables
+### 3. Contact form
 
-Create a `.env` file in the project root and add:
-
-```env
-VITE_API_URL=http://localhost:8080
-```
-
-> Replace the URL with your deployed backend URL when running in production.
+The form uses the deployed Spring Boot contact API by default.
 
 ### 4. Start the development server
 
@@ -138,9 +132,9 @@ This project is licensed under the MIT License.
 
 ## Amogh Shrivastav
 
-LinkedIn --- "https://www.linkedin.com/in/amogh-shrivastav-45a6b0346/
+[LinkedIn](https://www.linkedin.com/in/amogh-shrivastav-45a6b0346/)
 
-GitHub ---- "https://github.com/amogh8021"
+[GitHub](https://github.com/amogh8021)
 
 ## ⭐ Support
 

@@ -80,7 +80,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-gold/20 bg-gold/5 px-4 py-1 text-xs text-gold"
           >
             <span className="h-2 w-2 rounded-full bg-gold animate-pulse" />
-            Open for Internship Opportunities
+            Open to Internships and Entry-Level Roles
           </motion.div>
 
           {/* Name */}
