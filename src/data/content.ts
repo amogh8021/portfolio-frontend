@@ -158,6 +158,7 @@ export const projects: Project[] = [
     accent: "ink",
     status: "shipped",
     github: "https://github.com/amogh8021/Pulse--API-monitoring-and-rate-limiting",
+    live: "https://amogh8021.github.io/Pulse--API-monitoring-and-rate-limiting/",
     metrics: [
       { label: "Checks", value: "Scheduled" },
       { label: "Rate limits", value: "HTTP 429" },
