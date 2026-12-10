@@ -1,498 +1,85 @@
-
 export const profile = {
   name: 'Amogh Shrivastav',
-  title: 'Java Full Stack Developer',
-  motto: 'Every Great Product Begins with the Right Move.',
   email: 'amoghdev8021@gmail.com',
   github: 'https://github.com/amogh8021',
   linkedin: 'https://www.linkedin.com/in/amogh-shrivastav-45a6b0346/',
-  resumeUrl: "/resume/Amogh_resume.pdf",
-  focus:
-    'Building scalable backend applications with Spring Boot while crafting clean and responsive user experiences using React.',
+  resumeUrl: '/resume/Amogh_resume.pdf',
 };
 
-export const heroHeadlines = [
-  'Every Move Matters.',
-  'Think Ahead. Build Better.',
-  'Engineering with Strategy.',
-  'From Ideas to Reliable Software.',
-  'Solving Problems, One Move at a Time.',
+export const sections = [
+  { id: 'projects', label: 'Projects' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'about', label: 'About' },
+  { id: 'contact', label: 'Contact' },
 ];
 
-export const aboutParagraphs = [
-  `My journey into software development didn't begin with writing perfect code—it began with curiosity. I enjoyed understanding how things worked and slowly discovered that programming was the best way to turn ideas into something people could actually use.`,
-
-  `Alongside coding, chess became one of the biggest influences on how I think. It taught me that rushing rarely leads to good results. The strongest move isn't always the fastest one; it's the one you understand completely. That same mindset now shapes the way I approach software development.`,
-
-  `Before I start writing code, I like to understand the problem first. I spend time planning the structure, thinking about edge cases, and breaking larger problems into smaller, manageable pieces. It saves time later and makes debugging much easier when the application grows.`,
-
-  `Most of my learning has come from building projects instead of simply following tutorials. Every project has introduced new challenges—whether it was implementing authentication, designing REST APIs, managing application state, or improving database relationships. Each challenge has helped me become a more thoughtful developer.`,
-
-  `I'm currently focused on becoming a strong backend engineer while continuing to improve my frontend skills. My immediate goal is to contribute to a real engineering team through a software development internship, where I can learn from experienced developers and build software that solves meaningful problems.`,
+export const skillGroups = [
+  { name: 'Backend', items: ['Java', 'Spring Boot', 'Spring Security', 'Spring Data JPA', 'REST APIs'] },
+  { name: 'Data & deployment', items: ['PostgreSQL', 'MySQL', 'Flyway', 'Docker Compose', 'GitHub Actions'] },
+  { name: 'Frontend & testing', items: ['React', 'TypeScript', 'Tailwind CSS', 'JUnit', 'Mockito'] },
 ];
 
-
-
-export type SkillGroup = {
-  phase: string;
-  subtitle: string;
- 
-  items: {
-    name: string;
-    level: number;
-  }[];
-};
-
-export const skillGroups: SkillGroup[] = [
-  {
-    phase: "Preparation",
-   
-    subtitle:
-      "Building the fundamentals before making the first move.",
-
-    items: [
-      { name: "Java", level: 88 },
-      { name: "JavaScript", level: 82 },
-      { name: "TypeScript", level: 76 },
-      { name: "SQL", level: 82 },
-      { name: "DSA", level: 80 },
-    ],
-  },
-
-  {
-    phase: "Opening",
-   
-    subtitle:
-      "Building secure and scalable backend applications.",
-
-    items: [
-      { name: "Spring Boot", level: 86 },
-      { name: "Spring Security", level: 80 },
-      { name: "REST APIs", level: 88 },
-      { name: "Hibernate / JPA", level: 82 },
-      { name: "MySQL", level: 84 },
-    ],
-  },
-
-  {
-    phase: "Middlegame",
-   
-    subtitle:
-      "Crafting responsive, modern and interactive user interfaces.",
-
-    items: [
-      { name: "React", level: 78 },
-      { name: "HTML5", level: 92 },
-      { name: "CSS3", level: 86 },
-      { name: "Tailwind CSS", level: 84 },
-      { name: "Framer Motion", level: 68 },
-    ],
-  },
-
-  {
-    phase: "Endgame",
-   
-    subtitle:
-      "Testing, collaboration, deployment and continuous improvement.",
-
-    items: [
-      { name: "Git", level: 90 },
-      { name: "GitHub", level: 90 },
-      { name: "Postman", level: 92 },
-      { name: "Docker", level: 65 },
-      { name: "Deployment", level: 70 },
-    ],
-  },
-];
-
-export interface Project {
-  slug: string;
-
+type Project = {
   name: string;
-
-  tagline: string;
-
-  accent: 'gold' | 'forest' | 'ink';
-
-  status: 'shipped' | 'in-progress' | 'planned';
-
   category: string;
-
-  duration: string;
-
-  image: string[];
-
-  github?: string;
-
-  live?: string;
-
-  problem: string;
-
-  solution: string;
-
-  architecture: string;
-
-  challenges: string;
-
-  lessons: string;
-
-  features: string[];
-
-  techStack: string[];
-
-  metrics: {
-    label: string;
-    value: string;
-  }[];
-}
-
-
-export const projects: Project[] = [
-  {
-    slug: "pulse",
-    name: "Pulse",
-    tagline: "API monitoring and rate limiting",
-    category: "Full Stack",
-    duration: "2026",
-    image: [],
-    accent: "ink",
-    status: "shipped",
-    github: "https://github.com/amogh8021/Pulse--API-monitoring-and-rate-limiting",
-    live: "https://amogh8021.github.io/Pulse--API-monitoring-and-rate-limiting/",
-    metrics: [
-      { label: "Checks", value: "Scheduled" },
-      { label: "Rate limits", value: "HTTP 429" },
-    ],
-    problem:
-      "A failing endpoint can go unnoticed without a record of health checks, response times, and incident history.",
-    solution:
-      "Pulse runs scheduled and on-demand API checks and displays uptime, latency, and incident history in a React workspace.",
-    architecture:
-      "A Spring Boot API stores monitor schedules and execution history in PostgreSQL. Flyway manages schema changes, and Docker Compose runs the React frontend, API, and database.",
-    challenges:
-      "Preventing manual and scheduled checks from overlapping while keeping outbound requests limited to operator-approved destinations.",
-    lessons:
-      "Repeated failures and recoveries need explicit thresholds to avoid opening and closing incidents on every transient error.",
-    features: [
-      "Application-based monitor groups",
-      "Scheduled and on-demand GET checks",
-      "Configurable incident and recovery thresholds",
-      "Availability and latency analytics",
-      "In-app and optional email alerts",
-      "Fixed-window inbound rate limiting",
-    ],
-    techStack: ["Java 21", "Spring Boot", "React", "PostgreSQL", "Docker", "Flyway"],
-  },
-
-
-  {
-  slug: "bookstore",
-
-  name: "BookStore",
-
-  tagline:
-    "A production-inspired full-stack bookstore built with Spring Boot and React.",
-
-  category: "Full Stack",
-
-  duration: "7 week",
-
-  image: [
-       "/projects/bookstore/shop.png",
-      "/projects/bookstore/dashboard.png",
-      "/projects/bookstore/login.png"
-    ] ,
-
-  accent: "gold",
-
-  status: "shipped",
-
-  github: "https://github.com/amogh8021/Bookstore",
-
-  metrics: [
-    {
-      label: "Modules",
-      value: "10+",
-    },
-    {
-      label: "Security",
-      value: "JWT",
-    },
-    {
-      label: "Payment",
-      value: "Razorpay",
-    },
-    {
-      label: "User, Admin",
-      value: "Roles",
-    },
-  ],
-
-  problem:
-    "Most bookstore projects focus only on basic CRUD operations. I wanted to build a production-style application that combines secure authentication, role-based authorization, shopping cart management, online payments, order processing, and an admin dashboard into a single modular system.",
-
-  solution:
-    "Developed a complete full-stack bookstore where users can securely register, browse books, manage wishlists and carts, place orders, and complete online payments. Administrators can manage books, offers, orders, and users through protected REST APIs secured with Spring Security and JWT.",
-
-  architecture:
-    "Designed using a layered architecture (Controller → Service → Repository) with Spring Boot, Spring Security, JWT authentication, Hibernate/JPA, MySQL, and a React frontend communicating through REST APIs. The project follows clean separation of concerns with DTOs, mappers, exception handling, and modular services.",
-
-  techStack: [
-    "Java",
-    "Spring Boot",
-    "Spring Security",
-    "JWT",
-    "Hibernate",
-    "JPA",
-    "MySQL",
-    "React",
-    "javascript",
-    "chart.js",
-    "REST API",
-    "Docker",
-    "Google OAuth",
-    "Razorpay",
-  ],
-
-  features: [
-    "JWT Authentication",
-    "Google OAuth Login",
-    "Role-Based Authorization",
-    "Book Management",
-    "Shopping Cart",
-    "Wishlist",
-    "Order Management",
-    "Razorpay Payment Integration",
-    "Admin Dashboard",
-    "Offer Management",
-    "RESTful APIs",
-    "Responsive React UI",
-  ],
-
-  challenges:
-    "One of the biggest challenges was understanding Spring Security and implementing JWT authentication correctly while protecting routes based on user roles. Integrating payments, authentication, and multiple business modules into a clean architecture also required careful API and database design.",
-
-  lessons:
-    "This project helped me understand how real-world full-stack applications are structured. I learned how authentication, authorization, database relationships, REST APIs, frontend integration, and modular backend architecture work together to build scalable applications.",
-},
-
-{
-  slug: "poshansetu",
-
-  name: "PoshanSetu",
-
-  tagline:
-    "AI-powered nutrition and healthcare platform for Anganwadi management.",
-
-  category: "Full Stack (Team Project - 3)",
-
-  duration: "College Major Project",
-
- image: [
-  
-      "/projects/poshansetu/login.png",
-      "/projects/poshansetu/dashboard.png",
-      "/projects/poshansetu/parent.png",
-      "/projects/poshansetu/admin.png"
-    ] ,
-
-  accent: "forest",
-
-  status: "in-progress",
-
-
-  metrics: [
-    {
-      label: "Architecture",
-      value: "4-Tier",
-    },
-    {
-      label: "ML Models",
-      value: "2",
-    },
-    {
-      label: "User Roles",
-      value: "3",
-    },
-    {
-      label: "team-member",
-      value: "3",
-    },
-  ],
-
-  problem:
-    "Anganwadi centres still rely heavily on paper records to manage child growth, maternal health, vaccinations and nutrition. Manual workflows make it difficult to identify high-risk children, maintain historical records and coordinate efficiently between parents, healthcare workers and administrators.",
-
-  solution:
-    "Built an AI-powered healthcare platform that digitizes Anganwadi operations using React, Spring Boot and a Flask machine learning microservice. The system predicts child malnutrition and pregnancy risk, manages vaccination schedules, tracks nutrition and provides role-based dashboards for different users.",
-
-  architecture:
-    "Designed as a four-tier architecture with a React frontend, Spring Boot REST APIs, Flask-based ML microservice and MySQL database. Spring Security with JWT secures the application while REST communication connects the backend with machine learning services and Twilio SMS notifications.",
-
-  techStack: [
-    "Java",
-    "Spring Boot",
-    "Spring Security",
-    "JWT",
-    "React",
-    "Tailwind CSS",
-    "MySQL",
-    "Python",
-    "Flask",
-    "Scikit-Learn",
-    "Random Forest",
-    "REST API",
-    "Twilio",
-  ],
-
-  features: [
-    "JWT Authentication",
-    "Role-Based Access Control",
-    "Child Health Monitoring",
-    "Malnutrition Prediction",
-    "Pregnancy Risk Prediction",
-    "Vaccination Management",
-    "Nutrition Tracking",
-    "Attendance Management",
-    "Growth Analytics",
-    "Twilio SMS Notifications",
-    "REST API Integration",
-    "Responsive Dashboard",
-  ],
-
-  challenges:
-    "Coordinating multiple technologies across frontend, backend and machine learning services while maintaining secure authentication, REST communication and reliable data flow between Spring Boot and the Flask prediction service.",
-
-  lessons:
-    "This project strengthened my understanding of enterprise backend architecture, JWT authentication, REST API integration and team collaboration. It also gave me practical exposure to integrating machine learning services into a full-stack application.",
-
-},
-
-
-];
-
-export type StrategicMove = {
-  move: number;
-  notation: string;
-  title: string;
-  year: string;
-  detail: string;
+  summary: string;
+  contribution: string;
+  screenshot: { src: string; alt: string };
+  stack: string[];
+  highlights: { title: string; description: string }[];
+  source?: string;
+  demo?: string;
 };
 
-export const strategicMoves: StrategicMove[] = [
-  {
-    move: 1,
-    notation: "e4",
-    title: "Programming Fundamentals",
-    year: "2022",
-    detail:
-      "Started with the basics of programming, learning how logic, problem solving and clean thinking come together to build software.",
+export const pulse: Project = {
+  name: 'Pulse',
+  category: 'API monitoring and rate limiting',
+  summary: 'A dashboard for checking API availability, tracking response times, and investigating outages.',
+  contribution: 'I built the Spring Boot monitoring API, PostgreSQL data model, and React workspace.',
+  screenshot: {
+    src: '/projects/pulse/dashboard.jpg',
+    alt: 'Pulse sample dashboard showing monitor health, a response-time chart, and recent checks.',
   },
+  stack: ['Java 21', 'Spring Boot', 'PostgreSQL', 'React', 'Docker'],
+  highlights: [
+    { title: 'Scheduled checks', description: 'Run on demand or on a schedule and record latency and response status.' },
+    { title: 'Incident recovery', description: 'Open and resolve incidents after configurable failure and recovery thresholds.' },
+    { title: 'Rate limiting', description: 'Protect the API with a fixed-window limiter that returns HTTP 429 and Retry-After.' },
+  ],
+  source: 'https://github.com/amogh8021/Pulse--API-monitoring-and-rate-limiting',
+  demo: 'https://amogh8021.github.io/Pulse--API-monitoring-and-rate-limiting/',
+};
 
+export const otherProjects: Project[] = [
   {
-    move: 2,
-    notation: "Nf3",
-    title: "Java & Object-Oriented Programming",
-    year: "2023",
-    detail:
-      "Built a strong foundation in Java while understanding object-oriented programming, collections and writing maintainable code.",
-  },
-
-  {
-    move: 3,
-    notation: "Bb5",
-    title: "Backend Development",
-    year: "2024",
-    detail:
-      "Moved beyond console applications and started building REST APIs using Spring Boot, Hibernate and MySQL.",
-  },
-
-  {
-    move: 4,
-    notation: "O-O",
-    title: "Authentication & Security",
-    year: "2024",
-    detail:
-      "Implemented JWT authentication and role-based authorization with Spring Security, gaining a deeper understanding of secure backend development.",
-  },
-
-  {
-    move: 5,
-    notation: "d4",
-    title: "Full Stack Development",
-    year: "2025",
-    detail:
-      "Combined React with Spring Boot to build complete applications where frontend and backend communicate through REST APIs.",
-  },
-
-  {
-    move: 6,
-    notation: "c4",
-    title: "Building Real Projects",
-    year: "2025",
-    detail:
-      "Focused on applying concepts by building practical projects instead of only completing tutorials, learning through debugging and iteration.",
-  },
-
-  {
-    move: 7,
-    notation: "Re1",
-    title: "BookStore Project",
-    year: "2026",
-    detail:
-      "Developed a complete full-stack bookstore application featuring authentication, role-based access, product management and a responsive React frontend.",
-  },
-
-  {
-    move: 8,
-    notation: "Qd1",
-    title: "Next Move",
-    year: "Present",
-    detail:
-      "Preparing for software development internships while designing JuttJao, improving DSA skills and continuing to build production-ready applications.",
-  },
-];
-
-export const achievements = [
-  {
-    value: "7+",
-    label: "Projects Built",
-    detail:
-      "Full Stack and Backend applications using Java, Spring Boot, React and MySQL.",
+    name: 'Bookstore',
+    category: 'Full-stack e-commerce',
+    summary: 'A React storefront and admin dashboard for browsing books, managing carts and orders, and maintaining the catalog.',
+    contribution: 'I built the catalog, cart, order, and admin APIs and connected them to the React interface.',
+    screenshot: {
+      src: '/projects/bookstore/shop.png',
+      alt: 'Bookstore storefront with book listings.',
+    },
+    stack: ['Java 17', 'Spring Boot', 'React', 'MySQL', 'Docker'],
+    highlights: [
+      { title: 'Catalog search', description: 'Filter and paginate book results.' },
+      { title: 'Customer and admin roles', description: 'Use Spring Security and JWT to protect role-specific workflows.' },
+    ],
+    source: 'https://github.com/amogh8021/Bookstore',
   },
   {
-    value: "100+",
-    label: "DSA Problems",
-    detail:
-      "Solved on LeetCode and GeeksforGeeks to strengthen problem-solving skills.",
+    name: 'PoshanSetu',
+    category: 'College team project · In progress',
+    summary: 'A team-built nutrition management platform for Anganwadi workers, administrators, and parents.',
+    contribution: 'I contributed to Spring Boot role-based workflows and helped connect the React application to backend and ML services.',
+    screenshot: {
+      src: '/projects/poshansetu/login.png',
+      alt: 'PoshanSetu sign-in screen for its nutrition management platform.',
+    },
+    stack: ['Java', 'Spring Boot', 'React', 'JWT'],
+    highlights: [
+      { title: 'Role-based workflows', description: 'Support separate access for administrators, workers, and parents.' },
+      { title: 'Service integration', description: 'Connect the application to the team’s machine-learning services.' },
+    ],
   },
-  {
-    value: "100+",
-    label: "REST APIs",
-    detail:
-      "Developed secure and scalable REST APIs using Spring Boot.",
-  },
-  {
-    value: "3+",
-    label: "Certificates",
-    detail:
-      "Completed certifications in Java, Web Development and Backend technologies.",
-  },
-];
-
-export const chessQuotes = [
-  "Every move creates a new position. Every decision shapes the software.",
-  "Strong software is built the same way strong positions are built—patiently.",
-  "Good engineers don't rush solutions; they understand problems first.",
-  "The best move isn't always the fastest one. It's the one that lasts.",
-  "Planning saves more time than fixing avoidable mistakes.",
-  "Simple solutions usually come from deep understanding.",
-  "Every project teaches the next move.",
-];
-
-export const footerQuotes = [
-  "Every great product begins with the right move.",
-  "Building software with strategy, patience and purpose.",
-  "Think ahead. Build better.",
-  "Great software isn't rushed. It's carefully planned, one move at a time.",
 ];
