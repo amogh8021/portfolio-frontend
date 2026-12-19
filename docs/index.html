@@ -1,0 +1,131 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="description" content="Explore Amogh Shrivastav’s interactive full-stack portfolio, from Spring Boot and MERN projects to AI retrieval and a pixel platformer."><title>Amogh Shrivastav · Full-stack developer</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#142338;background:#fffdf5;font:18px/1.5 Arial,sans-serif}header{position:relative;isolation:isolate;height:max(720px,100svh);background:linear-gradient(#82cafe,#c1e9ff 58%,#ffefbc)}canvas{position:absolute;width:100%;height:100%;image-rendering:pixelated;z-index:-1}nav,main,section,footer{width:min(86%,1200px);margin:auto}nav,footer,article{display:flex;align-items:center;gap:32px}nav{padding-top:32px;font-size:16px;font-weight:bold}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}strong{margin-right:auto;font-size:26px;letter-spacing:-1px}strong span{font:900 23px monospace}a.btn{display:inline-block;background:#142338;color:white;border:2px solid #142338;border-radius:12px;padding:13px 23px;font-weight:bold;font-size:16px;box-shadow:0 4px #071122}a.light{background:#fffdf5;color:inherit;margin-left:10px}a.btn:hover{transform:translateY(-3px);text-decoration:none}main{position:absolute;left:0;right:0;top:24%}h1,h2,h3{letter-spacing:-.065em;line-height:1;margin:0}h1{font-size:clamp(68px,8.2vw,130px)}main p{font-size:clamp(20px,1.8vw,28px);letter-spacing:-.035em;line-height:1.4;margin:24px 0 32px}section,footer{padding:90px 0;border-bottom:2px solid}h2{font-size:clamp(48px,6vw,90px);margin-bottom:40px}h3{font-size:36px}article{padding:32px 0;border-top:1px solid #acb6be}article div{flex:1}article p{max-width:640px;margin-bottom:0}section a,footer a{text-decoration:underline;text-underline-offset:5px;font-weight:bold}aside{display:grid;grid-template-columns:1fr 1fr;gap:6vw}footer{flex-wrap:wrap}footer h2{width:100%;margin:0}
+@media(max-width:760px){nav{gap:15px;font-size:14px}nav .btn{display:none!important}strong{font-size:21px}strong span{font-size:17px}main{top:16%}h1{font-size:13vw}main p{font-size:19px;margin:16px 0 22px}a.btn{padding:10px 14px}aside{grid-template-columns:auto}article,footer{display:block}article a,footer a{display:inline-block;margin:20px 14px 0 0}section,footer{padding:60px 0}}
+
+#field{position:absolute;inset:43% 0 0;cursor:pointer;touch-action:manipulation}
+main,nav{position:relative;z-index:1;width:fit-content;margin:0 7%}nav{width:86%}main{position:absolute;margin:auto;width:min(86%,1200px);pointer-events:none}main a{pointer-events:auto}
+#hello{position:absolute;transform:translate(-50%,-100%);background:white;border:3px solid;border-radius:14px;padding:7px 14px;font:bold 16px monospace;box-shadow:0 4px;pointer-events:none}
+#hint{position:absolute;bottom:2%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fffdf5eb;border-radius:20px;font:bold 13px Arial;padding:6px 12px;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+@keyframes rise{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+main>*{animation:rise .7s backwards}main p{animation-delay:.14s}main a{animation-delay:.28s}
+.reveal{animation:rise .65s backwards}article,a{transition:transform .25s}article:hover{transform:translateY(-5px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><link rel="stylesheet" href="upgrades.css">
+<header><canvas aria-hidden=true></canvas><nav><strong><span>&lt;/&gt;</span> amogh.</strong><a href="#work">Work</a><a href="#stack">Stack</a><a href="#about">About</a><a class=btn href="#contact">Let’s talk</a><button id="search">Search <kbd>Ctrl K</kbd></button><button id="cv">Résumé</button></nav>
+<main><h1>Hey, I’m<br>Amogh.</h1><p>I’m a full-stack developer building web apps<br>with <b>MERN</b> and <b>Spring Boot.</b></p><a class=btn href="#work">View my work</a><a class="btn light" href="#contact">Get in touch</a></main><div id="field" role="button" tabindex="0" aria-label="Greet Amogh or use arrow keys to walk"></div><span id="hello" hidden>Hi there!</span><span id="hint">Tap me to say hi or the grass to walk</span></header>
+<section id=work><h2>Selected work.</h2>
+<article><div><h3>Pulse</h3><p>Is an API down or just slow? Pulse schedules health checks, tracks latency and records incidents. The Spring Boot backend also limits incoming requests.</p></div><a href="https://amogh8021.github.io/Pulse--API-monitoring-and-rate-limiting/">Live demo</a><a href="https://github.com/amogh8021/Pulse--API-monitoring-and-rate-limiting">GitHub</a></article>
+<article><div><h3>Bookstore</h3><p>A React storefront for searching books, saving favorites and placing orders. Spring Security separates shopper accounts from the admin tools for managing inventory and sales.</p></div><a href="https://github.com/amogh8021/Bookstore">GitHub</a></article>
+<article><div><h3>Pixel portfolio</h3><p>This page doubles as a platform game. JavaScript measures each card and skill tab as you scroll, then plots a jump to its top edge. Canvas draws the character frame by frame, so the landing spots follow the layout on different screens.</p><small>HTML5 · CSS Grid · JavaScript · Canvas 2D</small><br><a href="#stack">Explore the stack</a></div></article>
+<article><div><h3>PoshanSetu</h3><p>A team project for parents, health workers and administrators. I helped secure role-specific workflows with JWT and connect the React interface to machine learning services. The sample shows how the same app can give each role a different view.</p><small>React · Spring Boot · JWT · ML services</small></div><a href="https://github.com/amogh8021/Poshansetu">GitHub</a></article>
+<article><div><h3>ResearchDesk</h3><p>Ask a question across a collection of papers and check the answer against the original pages. A Python service retrieves relevant passages before generating a response. The React interface keeps citations alongside the answer.</p><small>React · Vite · FastAPI · Python · RAG</small></div><a href="https://github.com/amogh8021/3idiots_Intelligent_Research_assistant">GitHub</a></article>
+<article><div><h3>Clinzo</h3><p>What happens when two patients book the same appointment at once? This Spring Boot API turns a doctor’s availability into slots and uses optimistic locking to prevent a second booking from overwriting the first.</p><small>Java · Spring Boot · REST · Optimistic locking</small></div><a href="https://github.com/amogh8021/Clinzo-Telemedicine">GitHub</a></article></section>
+<section id=stack><h2>My stack.</h2><aside><div><h3>MERN</h3><p>I use React for interactive forms and views, Express on Node.js for API routes, and MongoDB for document storage. I like being able to follow a request through the entire app in JavaScript.</p></div><div><h3>Spring Boot</h3><p>I build REST APIs in Java, use Spring Security to control access and store relational data in MySQL or PostgreSQL. In Pulse, scheduled jobs keep the checks running even when the dashboard is closed.</p></div></aside></section>
+<section id=about><h2>About me.</h2><div class="bio"><div><h3>Amogh Shrivastav</h3><p>I'm a computer science student in Punjab, graduating from MIMIT in 2027. I like tracing a click through the whole system, from a React component to a database query and back.</p><p>That curiosity led me to build Pulse. One question I had to answer was how many failed checks should trigger an incident. I made the threshold configurable so a single slow request doesn’t have to wake anyone up.</p><p>I'm looking for backend and full-stack internships or entry-level roles, preferably in Noida.</p></div>
+<div class="log"><b>~/amogh/dev-log</b>
+<details open><summary>Open source · SmartCity</summary><p>I fixed the Maven compiler configuration for Java 21 compatibility. My pull request was merged into SmartCity.</p></details>
+<details><summary>Team project · PoshanSetu</summary><p>I worked with teammates on a health platform for parents, workers and admins. I helped secure role-specific workflows with JWT and connect the React interface to machine learning services.</p></details>
+<details><summary>Practice · 100+ problems</summary><p>I've solved over 100 data structures and algorithms problems. On the application side, I’m exploring how to bring generative AI into MERN projects.</p></details>
+<details><summary>Education · 2023–2027</summary><p>B.Tech in Computer Science Engineering at Malout Institute of Management and Information Technology, IKGPTU.</p></details></div></div><div class="choices"><a class="download" download href="https://portfolio-frontend-delta-tan.vercel.app/resumes/amogh-shrivastav-java-backend.pdf">Download Java résumé</a><a class="download" download href="https://portfolio-frontend-delta-tan.vercel.app/resumes/amogh-shrivastav-mern.pdf">Download MERN résumé</a></div></section>
+<footer id=contact><h2>Let’s talk.</h2><a href="mailto:amoghdev8021@gmail.com">amoghdev8021@gmail.com</a><a href="https://github.com/amogh8021">GitHub</a><a href="https://www.linkedin.com/in/amogh-shrivastav-45a6b0346/">LinkedIn</a></footer>
+<script>
+const field=document.querySelector('#field'),hello=document.querySelector('#hello'),hint=document.querySelector('#hint'),reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let pos=innerWidth<=760?.52:.75,target=pos,time=0,end=0,last=0,visible=true,ground,face=1
+function greet(){end=time+2;hint.hidden=true;draw(0)}
+function move(x){target=Math.min(.87,Math.max(.13,x));face=target<pos?1:-1;end=0;hint.hidden=true;if(reduce.matches)pos=target;draw(0)}
+field.onclick=e=>{
+let r=field.getBoundingClientRect(),x=e.clientX/r.width,y=(e.clientY-r.top)/r.height
+if(Math.abs(x-pos)<(innerWidth<=760?.22:.115)&&y<.81)greet()
+else if(y>.58)move(x)
+}
+field.onkeydown=e=>{if(['Enter',' ','ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();if(e.key.startsWith('Arrow'))move(pos+(e.key==='ArrowLeft'?-.15:.15));else greet()}}
+function draw(dt){
+let c=document.querySelector('canvas'),w=c.width=Math.round(c.clientWidth/3),h=c.height=Math.round(c.clientHeight/3),g=c.getContext('2d'),m=innerWidth<=760,s=703,R=()=> (s=s*16807%2147483647)/2147483647
+function b(x,y,a,d,col){g.fillStyle=col;g.fillRect(Math.round(x),Math.round(y),Math.ceil(a),Math.ceil(d))}
+for(let [x,y,l] of [[.02,.17,15],[.48,.27,10],[.91,.21,22],[.65,.46,12],[.27,.72,17],[.99,.6,16]]){
+x=((x+.21+time*.003*l/15)%1.42)-.21;if(m&&y<.55&&x<.8)continue
+for(let i=-4;i<=4;i++){let t=(5-Math.abs(i))*(.18+R()*.14)*l;b(x*w+i*l,y*h-t,l+1,t+1,'#ffffffaa');b(x*w+i*l,y*h,l+1,2,'#e8faff')}}
+if(!ground||ground.width!==w||ground.height!==h){
+ground=document.createElement('canvas');ground.width=w;ground.height=h;g=ground.getContext('2d')
+for(let j=0;j<4;j++)for(let x=0;x<w;x++){
+let y=h*(.75+j*.052)-Math.abs((x+45*j)%111-55)*(.65-j*.14)-R()*3
+if(m)y+=20
+b(x,y,1,h,['#99c4df','#76aec7','#498f99','#246670'][j])
+if(j>1&&R()<.19){let t=4+R()*13;for(let i=0;i<t;i++)b(x-i*.24,y-t+i,i*.48+1,2,j==2?'#498f99':'#246670')}
+}
+for(let x=0;x<w;x++){let y=h*.85+Math.sin(x/38)*3+R()*3;b(x,y,1,h,'#8cc94c');b(x,y,1,3,'#ceea68');for(let i=0;i<5;i++)b(x,y+R()*h*.15,R()*5,1,R()<.5?'#62ad45':'#abd951');if(R()<.07){b(x,y+7,1,5,'#32734b');b(x-1,y+6,3,2,R()<.5?'#fffceb':'#ffbc40')}}
+}
+g=c.getContext('2d');g.drawImage(ground,0,0)
+let k=Math.min(w/(m?55:108),h/(m?91:54)),X=w*pos,Y=h*.87
+let moving=Math.abs(target-pos)>.001
+if(moving)pos+=Math.sign(target-pos)*Math.min(dt*k*29/w,Math.abs(target-pos))
+hello.hidden=end<=time
+hello.style.left=pos*100+'%'
+hello.style.top=(Y-34*k)/h*100+'%' 
+g.translate(Math.round(X),Math.round(Y));g.scale(k,k)
+if(!document.body.classList.contains('roaming'))paint(g,moving,face,time,end)
+}
+function paint(g,moving,face,time,end,air=false){
+function b(x,y,a,d,col){g.fillStyle=col;g.fillRect(x,y,a,d)}
+let colors={a:'#152337',h:'#332635',r:'#55383c',s:'#ffbd88',t:'#da815e',o:'#fc7937',u:'#b63e28',y:'#ffad49',p:'#364561',l:'#788ca5',d:'#435370',w:'#fffaf0'}
+g.fillStyle='#305e4b88';g.beginPath();g.ellipse(0,0,17,1.6,0,0,7);g.fill()
+let rows=[
+'             aaaa  aa',
+'          aaahhhhaahhaa',
+'         ahhhrrrrhhhhhha',
+'       aahhrrhhhhhhhhhhhaa',
+'        ahhhhhhhhhhhhhhhha',
+'       ahhhhhhhhhhhhhhhhhha',
+'       ahhhahhhhaaahhhhhhha',
+'        aassahhasssahhhhhha',
+'        astssaatsssshhaahha',
+'       aaaaaasaaaaaahaasha',
+'       awsssaawsssaahastsa',
+'       asaasasssaasahassa',
+'        aaaaassaaaaastaah',
+'         asssssssssstta',
+'          asssaaasssta',
+'         aoatttttttauua',
+'        ayooaaaaaaaooooa',
+'       ayyoouuuuuoooyyooa',
+'       aooowoooowoooyyooa',
+'      aoooowoooowoooyoooua',
+' aaaaaaaaaaaaaaooooyooooua',
+' allllllllllllaoooyoooooua',
+'  adddddddddddaooaooooouua',
+'  addddddddddddaassttuuuaa',
+'   addddwwdddddaassssaaappa',
+'   addddwwwdddddaaaaatppppa',
+'    adddddddddddapppppppaaa',
+'    addddddddddddaaaaaaapppa',
+'   aaaaaaaaaaaaaaaaaaaaapppa',
+'  apppplllllllllllllllapppa',
+'  aaaaaaaaaaaaaaaaaaaaaaaa']
+let step=air?1:Math.sin(time*14);if(moving&&!air)g.translate(0,-Math.round(Math.abs(step)*2))
+if(moving){
+g.scale(face,1)
+rows=rows.slice(0,20).concat(['       aoooaooooaoooyoooua','       atttaouuuuaooouuua','        aaaappppppaattta','           apppppppaaaa'])
+for(let i=0;i<2;i++){
+let dx=Math.round(step*(i?3:-3)),dy=step*(i?1:-1)>0?-1:0
+b(i*4-4,-8,5,4,'#152337');b(i*4-4+dx,-5+dy,5,4,'#152337');b(i*4-5+dx,-2+dy,6,2,'#fffdf5')
+}
+}else if(!reduce.matches){
+if(time%4<.16)rows[11]=rows[11].replaceAll('aa','ss')
+if(time<end){g.translate(0,-Math.abs(Math.sin((end-time)*6))*2)}
+else if(Math.sin(time*3)>0)rows.splice(15,0,rows[15])
+}
+rows.forEach((r,i)=>[...r].forEach((v,j)=>{if(colors[v])b(j-15,i-rows.length-(moving?7:0),1,1,colors[v])}))
+}
+draw(0);onresize=()=>draw(0)
+function tick(t){
+if(visible&&t-last>=50){let dt=Math.min(.1,(t-last)/1000);last=t;time+=dt
+if(!reduce.matches||!hello.hidden)draw(dt)}
+requestAnimationFrame(tick)}
+requestAnimationFrame(tick)
+new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(field)
+let io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('reveal');io.unobserve(e.target)}}))
+document.querySelectorAll('article,aside,section h2,footer').forEach(el=>io.observe(el))
+</script><div id="trail" hidden><button id="score" aria-label="Jump to next uncollected star">★ 0/11</button><button id="walker" aria-label="Jump"><canvas width="40" height="40"></canvas></button><output id="speech" hidden></output></div><dialog aria-label="Search portfolio"><form method="dialog"><input type="search" aria-label="Search" placeholder="Find projects, skills or résumés"><button>Close</button></form><div id="results"></div></dialog><script src="upgrades.js"></script></html>

@@ -1,0 +1,81 @@
+button,input,.download{font:600 16px Arial;color:inherit;padding:12px 16px;border:2px solid #142338;border-radius:12px;background:#fffdf5}
+button,.download{cursor:pointer;transition:.2s;box-shadow:0 3px #142338}
+button:hover,.download:hover{transform:translateY(-2px);background:#ffda80}
+button[aria-pressed=true]{background:#142338;color:white}
+nav{gap:22px}nav button{background:#ffffff80}
+#work article{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:48px 0}
+#work article:hover{transform:none}
+article a{display:inline-block;margin:20px 22px 0 0}
+.demo{padding:28px;border:3px solid;border-radius:22px;background:#a7ddff;box-shadow:5px 6px #142338;font: bold 16px monospace;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;overflow:hidden}
+article:nth-of-type(2) .demo{background:#ffca90}
+article:nth-of-type(3) .demo{background:#c1e995}
+.demo button{align-self:start}
+.demo svg{width:100%;height:75px;background:#142338;border-radius:10px}
+.demo path{stroke-dasharray:600;animation:trace 3s linear infinite}
+@keyframes trace{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}
+.books,.people,.choices{display:flex;gap:12px;flex-wrap:wrap}
+.books i,.people i{font:900 30px monospace;background:#fffdf5;padding:14px;border:2px solid;border-radius:6px;box-shadow:3px 4px #142338;animation:bob 2s infinite alternate ease-in-out}
+.books i:nth-child(2),.people i:nth-child(2){background:#ff9878;animation-delay:-1s}
+.people i{border-radius:50%;font-size:21px}
+@keyframes bob{to{transform:translateY(-7px) rotate(4deg)}}
+#stack{background:#e2f4ff;border-radius:28px;padding:5%;margin-top:64px;border:3px solid;box-shadow:6px 7px}
+#stack aside{display:block;min-height:220px;margin-top:38px}
+#stack p{max-width:740px;font-size:21px}
+.tags{display:flex;gap:10px;flex-wrap:wrap}
+.tags span{border:2px solid;border-radius:8px;padding:7px 12px;background:#fffdf5;font:bold 16px monospace;animation:rise .45s backwards}
+#about .choices{margin-top:28px}
+.download{text-decoration:none}
+dialog{width:min(92%,570px);border:3px solid;border-radius:20px;background:#fffdf5;color:inherit;padding:20px;box-shadow:6px 8px}
+dialog::backdrop{background:#14233899;backdrop-filter:blur(6px)}
+dialog input{width:100%;min-width:0}
+dialog form{display:flex;gap:8px}
+#results{max-height:52vh;overflow:auto;margin-top:14px}
+#results a{display:block;padding:11px;border-radius:8px}
+#results a:hover,#results a:focus{background:#bce8ff}
+footer{padding-bottom:140px}
+@media(max-width:900px){nav{gap:12px}nav>a:not(.btn),nav .btn,nav kbd{display:none}nav button{font-size:14px;padding:10px}#work article{display:flex;flex-direction:column;align-items:stretch;gap:28px}.demo{padding:18px}#stack{padding:24px 16px}.choices button{font-size:14px;padding:10px}#stack p{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.bio{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}
+.log{background:#142338;color:white;border-radius:18px;padding:26px;box-shadow:6px 6px #81caff}
+.log b{color:#bbec84;font:700 18px monospace;display:block;margin-bottom:18px}
+details{border-top:1px solid #516276;padding:16px 0}
+summary{cursor:pointer;font-weight:bold}
+summary::marker{color:#ffb75b}
+details p{font-size:17px;margin:12px 0 0;color:#dfebff;animation:rise .35s}
+#trail{position:fixed;inset:0;pointer-events:none;z-index:6;overflow:hidden}
+#walker{position:absolute;pointer-events:auto;left:0;top:0;background:transparent;box-shadow:none;border:none;padding:0;transition:none;will-change:transform}
+#walker canvas{position:static;display:block;filter:drop-shadow(0 2px 0 #fff)}
+#speech{position:absolute;background:#fffdf5;border:2px solid;border-radius:12px;box-shadow:3px 3px;padding:9px 12px;max-width:min(245px,78vw);font:bold 14px/1.35 monospace;animation:rise .25s}
+#score{position:absolute;right:14px;top:14px;pointer-events:auto;background:#142338;color:#ffdc62;font:bold 17px monospace;box-shadow:0 3px #617b9c}
+.roaming #hint,.roaming #hello{display:none}
+#work article{padding-top:94px;scroll-margin-top:42px}
+#work h2{margin-bottom:16px}
+.demo,.choices button{position:relative;overflow:visible}
+#stack .choices{padding-top:61px}
+#stack h2{margin-bottom:26px}
+.star{position:absolute;top:-37px;left:50%;transform:translateX(-50%);font:900 27px/1 monospace;color:#ffcb36;-webkit-text-stroke:1px #774017;filter:drop-shadow(0 2px #b96714);animation:floatStar 1s ease-in-out infinite alternate;pointer-events:none}
+.demo .star{left:78%}
+.earned .star{display:none}
+.earned{outline:3px solid #eda91f;outline-offset:4px}
+@keyframes floatStar{to{translate:0 -5px}}
+.spark{position:absolute;width:8px;height:8px;background:#ffbb29;animation:burst .62s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(180deg);opacity:0}}
+#quest{font:700 16px/1.6 monospace;margin:0 0 34px}
+#about h2{margin-bottom:90px}
+footer{padding:105px 0 120px}
+@media(max-width:840px){.bio{display:block}.log{padding:20px;margin-top:86px}#stack .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}#stack .choices button{padding:10px 1px;font-size:13px}#score{font-size:14px;padding:9px}#stack{width:94%}}
+#stack .star{left:82%;font-size:21px;top:-27px}
+#stack .earned{outline-color:#67a431}
+#work h2{padding-right:16%}
+@media(max-width:760px){#work h2{font-size:42px}#stack .star{left:90%}}
+article:nth-of-type(4) .demo{background:#f7b9c9}
+article:nth-of-type(5) .demo{background:#c5c1ff}
+article:nth-of-type(6) .demo{background:#93e6da}
+.role{font:800 clamp(23px,2.5vw,37px)/1.1 Arial;letter-spacing:-.04em}
+.demo:has(.role){min-height:290px;gap:24px}
+.demo:has(.role) output{min-height:42px}
+article small{display:block;margin-top:15px;font:700 15px/1.6 monospace;color:#405673}
+.debug .demo:before,.debug #stack .choices button:before{content:'';position:absolute;top:-5px;left:0;right:0;border-top:4px dashed #a02680;pointer-events:none}
+#stack .choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+#stack .choices button{padding:13px 3px}
+@media(max-width:620px){#stack .choices{margin-inline:-10px;gap:4px}#stack .choices button{font-size:clamp(11px,2.85vw,14px);padding:10px 0;overflow-wrap:anywhere}}

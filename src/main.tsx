@@ -12,7 +12,7 @@ import './style.css'
 import './motion.css'
 
 const recruiter = /^\/recruiter\/?$/.test(location.pathname)
-const home = recruiter ? '/' : ''
+const home = recruiter ? '/classic.html' : ''
 const anchor = (id: string) => home + '#' + id
 const categories = ['All', ...new Set(projects.flatMap(project => project.categories))]
 
@@ -141,7 +141,7 @@ function Recruiter() {
     <div className="actions"><a className="primary" href={'mailto:' + email}>Email Amogh <ArrowUpRight size={16}/></a><a href={github}>GitHub <ArrowUpRight size={16}/></a><a href={linkedin}>LinkedIn <ArrowUpRight size={16}/></a><button className="secondary print" onClick={() => print()}>Print profile</button></div>
     <section id="resumes"><h2>Résumés</h2><ResumeList/></section>
     <section><h2>Technical skills</h2><dl>{layers.map(l => <div key={l.name}><dt>{l.name}</dt><dd>{l.stack}</dd></div>)}</dl></section>
-    <section><h2>Selected projects</h2>{projects.map(p => <div className="recruiter-project" key={p.id}><h3><a href={'/#' + p.id}>{p.name} <ArrowUpRight size={16}/></a></h3><p>{p.label} · {p.stack}</p>{p.source && <a href={p.source}>Source repository <ArrowUpRight size={14}/></a>}</div>)}</section>
+    <section><h2>Selected projects</h2>{projects.map(p => <div className="recruiter-project" key={p.id}><h3><a href={'/classic.html#' + p.id}>{p.name} <ArrowUpRight size={16}/></a></h3><p>{p.label} · {p.stack}</p>{p.source && <a href={p.source}>Source repository <ArrowUpRight size={14}/></a>}</div>)}</section>
     <section><h2>Education</h2><p>B.Tech, Computer Science Engineering · 2023–2027 · CGPA 7.5/10</p><p>Malout Institute of Management and Information Technology, affiliated with I.K. Gujral Punjab Technical University.</p><p>Currently learning advanced MERN and Generative AI through AccioJob.</p></section>
   </main>
 }
