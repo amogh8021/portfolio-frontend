@@ -1,0 +1,4 @@
+{
+  "framework": "vite",
+  "rewrites": [{ "source": "/recruiter", "destination": "/index.html" }]
+}
